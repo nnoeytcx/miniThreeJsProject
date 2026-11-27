@@ -375,7 +375,7 @@ export class SpotifyCatalogService {
         }
 
         const q = encodeURIComponent(query.trim() || 'synthwave')
-        const res = await fetch(`https://api.spotify.com/v1/search?q=${q}&type=track&limit=12`, {
+        const res = await fetch(`https://api.spotify.com/v1/search?q=${q}&type=track&limit=10`, {
             headers: { Authorization: `Bearer ${this.accessToken}` }
         })
 
